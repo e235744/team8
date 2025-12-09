@@ -1,0 +1,25 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = '知能情報コース'
+theme = 'moonwalk'
+
+[menu]
+  [[menu.main]]
+    name = "ホーム"
+    url = "/"
+    weight = 10
+
+  [[menu.main]]
+    name = "学部について"
+    url = "/about/"
+    weight = 20
+
+  [[menu.main]]
+    name = "教員紹介"
+    url = "/faculty/"
+    weight = 30
+
+  [[menu.main]]
+    name = "アクセス"
+    url = "/access/"
+    weight = 40
